@@ -2,8 +2,8 @@
  "schema": "bibliothecarius.catalog/1",
  "schema_url": "https://bibliothecarius-modernus.github.io/api/catalog.schema.json",
  "documentation": "https://bibliothecarius-modernus.github.io/api/README.md",
- "generated_at": "2026-11-25T18:32:21Z",
- "version": "export:2026-11-25;registry:2026-11-25",
+ "generated_at": "2026-12-17T18:39:06Z",
+ "version": "export:2026-12-17;registry:2026-12-17",
  "publisher": {
   "name": "Bibliothecarius Modernus",
   "url": "https://bibliothecarius-modernus.github.io",
@@ -29,15 +29,15 @@
   ]
  },
  "counts": {
-  "works": 3772,
-  "publications": 295,
-  "parts": 8,
+  "works": 3773,
+  "publications": 296,
+  "parts": 9,
   "manuscript_objects": 3,
   "manuscript_units": 29,
   "works_by_status": {
    "untranslated": 3583,
    "published": 179,
-   "candidate": 7,
+   "candidate": 8,
    "rejected": 1,
    "translated": 2
   },
@@ -17801,6 +17801,27 @@
    "estimated_minutes": 623.1,
    "translated_by_bibliothecarius": false,
    "publications": []
+  },
+  {
+   "id": "pl062-901",
+   "kind": "work",
+   "author": "S. FAUSTUS RHEGIENSIS",
+   "title_latin": "De Spiritu sancto libri duo.",
+   "pl_volume": 62,
+   "columns": {
+    "start": 9,
+    "end": 40
+   },
+   "century": "4th-5th",
+   "section": "main",
+   "status": "candidate",
+   "english_translation_status": "partial-only",
+   "boundary_verified": true,
+   "estimated_minutes": 95.3,
+   "translated_by_bibliothecarius": true,
+   "publications": [
+    "pub-2889"
+   ]
   },
   {
    "id": "pl063-001",
@@ -72223,6 +72244,24 @@
    "publications": []
   },
   {
+   "id": "pl062-901/liber-i",
+   "kind": "part",
+   "catalog_id": "pl062-901",
+   "ordinal": 1,
+   "label": "Liber I",
+   "title": "De Spiritu sancto, liber primus",
+   "columns": {
+    "start": 9,
+    "end": 24
+   },
+   "status": "published",
+   "english_translation_status": "unknown",
+   "verified": true,
+   "publications": [
+    "pub-2889"
+   ]
+  },
+  {
    "id": "pl080-032/sententiarum-libri-quinque",
    "kind": "part",
    "catalog_id": "pl080-032",
@@ -76511,7 +76550,8 @@
    "related": {
     "same_author": [
      "pl058-012",
-     "pl058-013"
+     "pl058-013",
+     "pl062-901"
     ],
     "adjacent_in_volume": {
      "prev": "pl058-013",
@@ -93978,6 +94018,71 @@
     }
    },
    "version": "2026-11-25T18:07:05Z"
+  },
+  {
+   "id": "pub-2889",
+   "kind": "publication",
+   "catalog_id": "pl062-901",
+   "part_id": "pl062-901/liber-i",
+   "project_id": "de-spiritu-sancto-libri-duo-20261217",
+   "title_english": "On the Holy Spirit, Book I",
+   "title_latin": "De Spiritu sancto, liber I",
+   "author": "Faustus of Riez",
+   "pl_volume": 62,
+   "columns": {
+    "start": 9,
+    "end": 24
+   },
+   "century": "4th-5th",
+   "status": "published",
+   "youtube_visibility": "public",
+   "published_at": "2026-12-17T18:38:23Z",
+   "urls": {
+    "youtube": "https://www.youtube.com/watch?v=K4Ogk0t8jsw",
+    "blog": "https://bibliothecarius-modernus.github.io/2026/12/de-spiritu-sancto-liber-i-faustus-of-riez/",
+    "archive": "https://archive.org/details/on-the-holy-spirit-book-i",
+    "github": "https://github.com/wryan14/Latin-Patristic-Texts/tree/main/Patrologia_Latina/vol_62/Faustus%20of%20Riez%20-%20On%20the%20Holy%20Spirit,%20Book%20I"
+   },
+   "doi": null,
+   "provenance": {
+    "source_of_record": "pipeline",
+    "generation": "v2",
+    "translator_model": "openai/gpt-5.5",
+    "translation_date": "2026-12-17",
+    "translation_date_source": "project_state",
+    "source_check": true,
+    "translation_qa": "attention"
+   },
+   "review": {
+    "status": "coverage-verified",
+    "checked_at": "2026-12-17",
+    "known_defects": []
+   },
+   "rights": {
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_status": "declared",
+    "source_text_rights": "not-redistributed",
+    "source_text": "Latin: Migne, Patrologia Latina (1844–65), public domain; only the Latin paired inside the published translation is served",
+    "note": null
+   },
+   "locators": {
+    "work": "pl062-901/liber-i",
+    "passages_available": false,
+    "web_anchor_pattern": "https://bibliothecarius-modernus.github.io/2026/12/de-spiritu-sancto-liber-i-faustus-of-riez/#chunk-{n}"
+   },
+   "related": {
+    "same_author": [
+     "pl058-012",
+     "pl058-013",
+     "pl058-014"
+    ],
+    "adjacent_in_volume": {
+     "prev": "pl062-900",
+     "next": null
+    }
+   },
+   "version": "2026-12-17T18:38:56Z"
   }
  ]
 }
