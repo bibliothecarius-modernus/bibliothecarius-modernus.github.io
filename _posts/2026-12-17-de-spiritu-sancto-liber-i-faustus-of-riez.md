@@ -2,7 +2,7 @@
 layout: tabbed_post
 title: "De Spiritu sancto, liber I (c. 5th century)"
 date: 2026-12-17
-listed: false
+listed: true
 categories: [pneumatology, trinitarian-theology, post-nicene-fathers]
 youtube_id: "K4Ogk0t8jsw"
 translation_json: "/assets/translations/2026-12-17-de-spiritu-sancto-liber-i-faustus-of-riez.json"
