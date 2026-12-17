@@ -2,6 +2,7 @@
 layout: tabbed_post
 title: "De Spiritu sancto, liber I (c. 5th century)"
 date: 2026-12-17
+publish_date: 2026-12-17
 listed: true
 categories: [pneumatology, trinitarian-theology, post-nicene-fathers]
 youtube_id: "K4Ogk0t8jsw"
