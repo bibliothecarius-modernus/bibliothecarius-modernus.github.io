@@ -97,12 +97,12 @@ model, research model or review status says so ("legacy edition", "not recorded"
       </tr>
       <tr>
         <th>Translation</th>
-        <td>Bibliothecarius Modernus{% if translation_model %}, produced with <code>{{ translation_model }}</code>{% endif %}{% if is_v2 %}, in short source-anchored segments, checked by deterministic source-coverage validation, an independent review by a model of a different family, and corrections recorded by the curator with their Latin basis{% elsif translation_model %}, with the lighter checks of the 2024–25 workflow (no segment-level coverage check, no independent review){% else %} — model not recorded for this legacy edition (2024–25 workflow: AI-assisted translation with lighter checks and no per-segment provenance){% endif %}.</td>
+        <td>Bibliothecarius Modernus{% if translation_model %}, produced with <code>{{ translation_model }}</code>{% endif %}{% if is_v2 %}, in short source-anchored segments, checked by deterministic source-coverage validation and an independent review by a model of a different family{% elsif translation_model %}, with the lighter checks of the 2024–25 workflow (no segment-level coverage check, no independent review){% else %} — model not recorded for this legacy edition (2024–25 workflow: AI-assisted translation with lighter checks and no per-segment provenance){% endif %}.</td>
       </tr>
       {% if page.research_model or is_v2 %}
       <tr>
         <th>Research</th>
-        <td>{% if page.research_model %}Contextual research produced with <code>{{ page.research_model }}</code> (web-search-augmented), read against the cited sources by the curator{% if page.research_record %}, and kept as a verified claims record from which the introduction, description and metadata derive{% endif %}{% else %}Research model not recorded{% endif %}. {% if page.research_record %}Bibliography: see the end of the Analysis tab.{% endif %}</td>
+        <td>{% if page.research_model %}Contextual research produced with <code>{{ page.research_model }}</code> (web-search-augmented){% if page.research_record %}, and kept as a verified claims record from which the introduction, description and metadata derive{% endif %}{% else %}Research model not recorded{% endif %}. {% if page.research_record %}Bibliography: see the end of the Analysis tab.{% endif %}</td>
       </tr>
       {% endif %}
       <tr>
